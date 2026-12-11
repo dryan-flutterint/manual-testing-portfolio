@@ -1,5 +1,8 @@
 # API Test Cases
 
+These API checks are separate from the 20 manual website scenarios in the
+[test strategy](../01-test-strategy/test-strategy.md#core-website-scenarios).
+
 ## API-001: Retrieve Competition Engine documentation
 
 **Status:** Not executed

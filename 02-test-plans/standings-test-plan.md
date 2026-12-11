@@ -10,6 +10,20 @@
 | Status | Planned |
 | Related strategy | [Test strategy](../01-test-strategy/test-strategy.md) |
 
+## Related core scenarios
+
+The planned standings coverage includes CORE-06–CORE-10 in
+[standings.feature](../03-test-cases/standings.feature), navigation to and
+from standings (CORE-02 and CORE-03) in
+[navigation.feature](../03-test-cases/navigation.feature), and the narrow
+screen check (CORE-18) in
+[content-and-usability.feature](../03-test-cases/content-and-usability.feature).
+These scenarios are not yet executed.
+
+The other core scenarios cover navigation, games, content and usability
+outside this standings-specific plan. Comparing standings with another
+source remains planned work and is not covered by these core scenarios.
+
 ## Objective
 
 Check that visitors can find and use the standings page on desktop and
@@ -37,13 +51,15 @@ mobile layouts.
 
 1. Locate the standings page and record its URL.
 2. Observe the table, headings and any available selectors.
-3. Write test cases using confirmed behaviour and available requirements.
+3. Review the draft scenarios against confirmed behaviour and available
+   requirements; add cases for any remaining planned checks.
 4. Execute the cases on desktop and a mobile device or browser viewport.
 5. Record results, evidence and any suspected defects.
 6. Summarise what was tested and what remains untested.
 
-If a feature is not present or an expected result cannot be confirmed, record
-that limitation rather than assuming a failure.
+If a feature is not present, record the case as not applicable. If an
+expected result cannot be confirmed, record that limitation rather than
+assuming a failure.
 
 ## Environment
 
@@ -81,7 +97,7 @@ competitions and seasons, and note the time of each observation.
 
 ## Exit criteria
 
-- Planned cases are executed or marked blocked.
+- Planned cases are executed, marked blocked, or documented as not applicable.
 - Results and evidence are recorded.
 - Suspected defects and untested areas are documented.
 - A short test summary is prepared.

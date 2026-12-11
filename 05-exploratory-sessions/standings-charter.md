@@ -3,6 +3,12 @@
 **Status:** Planned  
 **Time box:** 30 minutes
 
+This planned session complements the draft standings scenarios
+CORE-06–CORE-10 in [standings.feature](../03-test-cases/standings.feature)
+and the narrow-screen scenario CORE-18 in
+[content-and-usability.feature](../03-test-cases/content-and-usability.feature).
+It is not a substitute for recording their individual execution results.
+
 ## Mission
 
 Explore the standings page to identify usability and navigation issues on

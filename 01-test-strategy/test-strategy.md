@@ -14,6 +14,7 @@ The project is independent and is not affiliated with EuroLeague Basketball.
 - Website navigation
 - Fixtures and results
 - Standings
+- News content and basic keyboard navigation
 - Desktop and mobile layouts
 
 ### Out of scope
@@ -31,8 +32,26 @@ The project is independent and is not affiliated with EuroLeague Basketball.
 - Record confirmed issues with reproduction steps and evidence.
 - Recheck reported issues if they are subsequently fixed.
 
-Testing will be manual and limited to normal, read-only use of the public
-website. No automated traffic or disruptive testing will be performed.
+Website testing will be manual and limited to normal, read-only use of the
+public website. No automated website traffic or disruptive testing will be
+performed. The separately documented API checks are outside this website
+strategy.
+
+### Core website scenarios
+
+The 20 draft scenarios below are manual documentation, not automated tests.
+Their expected behaviour and feature availability must be confirmed before
+execution; unavailable features should be recorded as not applicable.
+
+| Area | Scenarios | Feature file |
+|---|---|---|
+| Navigation | CORE-01–CORE-05 | [Navigation](../03-test-cases/navigation.feature) |
+| Standings | CORE-06–CORE-10 | [Standings](../03-test-cases/standings.feature) |
+| Games and results | CORE-11–CORE-15 | [Games and results](../03-test-cases/games-and-results.feature) |
+| Content and usability | CORE-16–CORE-20 | [Content and usability](../03-test-cases/content-and-usability.feature) |
+
+See the [test summary](../06-test-metrics/test-summary.md) for execution
+status.
 
 ## Risks
 
@@ -76,7 +95,8 @@ Testing can begin when:
 
 The planned test session can end when:
 
-- All selected cases have been executed or marked blocked.
+- All selected cases have been executed, marked blocked, or documented as
+  not applicable.
 - Results and supporting evidence have been recorded.
 - Any suspected defects have been documented.
 - Remaining risks and untested areas are noted in the summary.

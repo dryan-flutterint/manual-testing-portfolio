@@ -4,6 +4,10 @@
 
 Practise documenting manual API tests for EuroLeague data.
 
+This API plan is separate from the 20 manual website scenarios listed in the
+[test strategy](../01-test-strategy/test-strategy.md#core-website-scenarios).
+API checks do not establish whether website navigation or page content works.
+
 ## Candidate APIs
 
 | API | Base URL | Proposed use |

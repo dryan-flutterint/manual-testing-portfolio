@@ -2,6 +2,9 @@
 
 A Postman collection for practising API testing with EuroLeague game data.
 
+These API checks are separate from the 20 manual website scenarios in the
+[test strategy](../01-test-strategy/test-strategy.md#core-website-scenarios).
+
 ## Run the tests
 
 1. Open Postman and select **Import**.

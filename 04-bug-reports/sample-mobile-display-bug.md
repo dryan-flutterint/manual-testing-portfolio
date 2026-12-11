@@ -3,6 +3,10 @@
 > Fictional example for learning. This is not a reported issue with the
 > EuroLeague website.
 
+Related draft scenario: CORE-18 in
+[content-and-usability.feature](../03-test-cases/content-and-usability.feature).
+This example is not an execution result for that scenario.
+
 | Field | Sample value |
 |---|---|
 | ID | BUG-SAMPLE-01 |
