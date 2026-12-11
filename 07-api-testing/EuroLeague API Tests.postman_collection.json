@@ -12,55 +12,36 @@
         {
           "listen": "prerequest",
           "script": {
-            "exec": [
-              "pm.test(\"Status is 200\", function () {\r",
-              "    pm.response.to.have.status(200);\r",
-              "});\r",
-              "\r",
-              "pm.test(\"Response contains games\", function () {\r",
-              "    const body = pm.response.json();\r",
-              "    pm.expect(body.data).to.be.an(\"array\").that.is.not.empty;\r",
-              "});\r",
-              "\r",
-              "pm.test(\"Games belong to the requested season and round\", function () {\r",
-              "    const games = pm.response.json().data;\r",
-              "    pm.expect(games).to.be.an(\"array\").that.is.not.empty;\r",
-              "\r",
-              "    games.forEach(function (game) {\r",
-              "        pm.expect(game.season.code).to.eql(\"E2024\");\r",
-              "        pm.expect(game.round).to.eql(1);\r",
-              "    });\r",
-              "});"
-            ],
             "type": "text/javascript",
-            "packages": {}
+            "exec": [
+              ""
+            ]
           }
         },
         {
           "listen": "test",
           "script": {
-            "exec": [
-              "pm.test(\"Status is 200\", function () {\r",
-              "    pm.response.to.have.status(200);\r",
-              "});\r",
-              "\r",
-              "pm.test(\"Response contains games\", function () {\r",
-              "    const body = pm.response.json();\r",
-              "    pm.expect(body.data).to.be.an(\"array\").that.is.not.empty;\r",
-              "});\r",
-              "\r",
-              "pm.test(\"Games belong to the requested season and round\", function () {\r",
-              "    const games = pm.response.json().data;\r",
-              "    pm.expect(games).to.be.an(\"array\").that.is.not.empty;\r",
-              "\r",
-              "    games.forEach(function (game) {\r",
-              "        pm.expect(game.season.code).to.eql(\"E2024\");\r",
-              "        pm.expect(game.round).to.eql(1);\r",
-              "    });\r",
-              "});"
-            ],
             "type": "text/javascript",
-            "packages": {}
+            "exec": [
+              "pm.test(\"Status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Response contains games\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.data).to.be.an(\"array\").that.is.not.empty;",
+              "});",
+              "",
+              "pm.test(\"Games belong to the requested season and round\", function () {",
+              "    const games = pm.response.json().data;",
+              "    pm.expect(games).to.be.an(\"array\").that.is.not.empty;",
+              "",
+              "    games.forEach(function (game) {",
+              "        pm.expect(game.season.code).to.eql(\"E2024\");",
+              "        pm.expect(game.round).to.eql(1);",
+              "    });",
+              "});"
+            ]
           }
         }
       ],

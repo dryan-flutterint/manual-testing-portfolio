@@ -1,0 +1,18 @@
+# EuroLeague API Tests
+
+A Postman collection for practising API testing with EuroLeague game data.
+
+## Run the tests
+
+1. Open Postman and select **Import**.
+2. Select `EuroLeague API Tests.postman_collection.json`.
+3. Open **Valid Games 24_25** and click **Send**.
+4. Check **Test Results** in the response area.
+
+The tests check the HTTP status, that games are returned, and that each
+game belongs to the requested season and round.
+
+## Notes
+
+This is an independent learning project. The endpoint and response may
+change; the checks are based on observed behaviour, not an official contract.
