@@ -1,6 +1,6 @@
 # Bug Report: [Short description]
 
-Copy this template into a new file for each bug.
+Copy this template into a new file for each bug...
 
 | Field | Details |
 |---|---|
