@@ -12,6 +12,11 @@
 | Device or viewport | To be recorded |
 | Target | https://www.euroleaguebasketball.net/en/euroleague/ |
 
+For data-dependent scenarios, record the selected season or round, source,
+observation time and any item used for comparison. Record the chosen link,
+club, game, article or table view where relevant. Confirm draft expectations
+before marking a result as passed or failed.
+
 ## Results
 
 | Scenario | Actual result | Status | Evidence / defect |

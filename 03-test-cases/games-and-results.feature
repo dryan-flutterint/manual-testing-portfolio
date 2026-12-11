@@ -1,29 +1,35 @@
 Feature: EuroLeague games and results
 
+  # Expected behaviour is a draft assumption until verified against the site.
+
   Scenario: CORE-11 View a completed game
     Given a completed game is available on the games or results page
     When I inspect the game
-    Then both teams and the final score should be visible
+    Then the home and away team names should be displayed
+    And a numeric score should be displayed for each team
 
   Scenario: CORE-12 View an upcoming game
     Given a scheduled game is available on the games or results page
     When I inspect the game
-    Then both teams and the scheduled date or time should be visible
+    Then the home and away team names should be displayed
+    And the scheduled date or time should be displayed
 
   Scenario: CORE-13 Open game details
     Given I am on the games or results page
     And a game details link is available
+    And I record the game's two team names
     When I select the game
-    Then the corresponding game's details should open
+    Then the game details page should display both recorded team names
 
   Scenario: CORE-14 Compare a completed game's score
-    Given I record a completed game's teams and score on the results page
+    Given I record each team's name and score for a completed game on the results page
     When I open that game's details
-    Then the teams and score should match the results page
+    Then the details page should display each recorded team with its recorded score
 
   Scenario: CORE-15 Filter games
     Given I am on the games page
-    And a season or round selector is available
-    When I select an available filter
-    Then the selected filter should be displayed
-    And the games should correspond to that filter
+    And a round selector is available
+    And the displayed games can be identified by round
+    When I select a round containing games
+    Then the round selector should show the selected round
+    And every displayed game should belong to the selected round
