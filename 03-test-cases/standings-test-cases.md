@@ -37,3 +37,17 @@
 
 **Expected result:** Club names remain readable when they wrap, and the table
 can be used.
+
+## Sample execution results
+
+**Note:** These results are simulated for learning; they do not represent an
+actual test run.
+
+| Test case | Simulated result |
+|---|---|
+| TC-01 | Pass |
+| TC-02 | Pass |
+| TC-03 | Pass |
+| TC-04 | Pass |
+
+**Summary:** 4 passed, 0 failed, 0 blocked (simulated).
