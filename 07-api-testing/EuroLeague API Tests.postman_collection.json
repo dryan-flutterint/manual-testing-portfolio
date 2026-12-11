@@ -1,0 +1,97 @@
+{
+  "info": {
+    "_postman_id": "0ec42ae4-fa88-4a3e-88e4-1ab6a12a84ec",
+    "name": "EuroLeague API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "38061898"
+  },
+  "item": [
+    {
+      "name": "Valid Games 24_25",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "pm.test(\"Status is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});\r",
+              "\r",
+              "pm.test(\"Response contains games\", function () {\r",
+              "    const body = pm.response.json();\r",
+              "    pm.expect(body.data).to.be.an(\"array\").that.is.not.empty;\r",
+              "});\r",
+              "\r",
+              "pm.test(\"Games belong to the requested season and round\", function () {\r",
+              "    const games = pm.response.json().data;\r",
+              "    pm.expect(games).to.be.an(\"array\").that.is.not.empty;\r",
+              "\r",
+              "    games.forEach(function (game) {\r",
+              "        pm.expect(game.season.code).to.eql(\"E2024\");\r",
+              "        pm.expect(game.round).to.eql(1);\r",
+              "    });\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status is 200\", function () {\r",
+              "    pm.response.to.have.status(200);\r",
+              "});\r",
+              "\r",
+              "pm.test(\"Response contains games\", function () {\r",
+              "    const body = pm.response.json();\r",
+              "    pm.expect(body.data).to.be.an(\"array\").that.is.not.empty;\r",
+              "});\r",
+              "\r",
+              "pm.test(\"Games belong to the requested season and round\", function () {\r",
+              "    const games = pm.response.json().data;\r",
+              "    pm.expect(games).to.be.an(\"array\").that.is.not.empty;\r",
+              "\r",
+              "    games.forEach(function (game) {\r",
+              "        pm.expect(game.season.code).to.eql(\"E2024\");\r",
+              "        pm.expect(game.round).to.eql(1);\r",
+              "    });\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2024/games?roundNumber=1",
+          "protocol": "https",
+          "host": [
+            "api-live",
+            "euroleague",
+            "net"
+          ],
+          "path": [
+            "v2",
+            "competitions",
+            "E",
+            "seasons",
+            "E2024",
+            "games"
+          ],
+          "query": [
+            {
+              "key": "roundNumber",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
