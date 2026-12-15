@@ -67,16 +67,6 @@ For scenario wording, see the
 | Take notes as you go | Relying on memory at the end | Small observations are the first to be lost |
 | Debrief after every session | Ending when the time runs out | Findings become defect reports or new test cases |
 
-## Automation
-
-| Do | Avoid | Why |
-|---|---|---|
-| Automate a check only after its expected result is confirmed by hand | Automating a draft scenario | The code repeats the wrong expectation every run |
-| Name each automated test after its scenario ID | Names that only describe the code | A result can be traced back to the scenario |
-| Find elements by what the user sees, such as a link's name | Relying on the page's internal structure | The test survives a redesign |
-| Treat a skipped or blocked run as not tested | Reading "no failures" as a pass | A run that tested nothing also has no failures |
-| Keep traffic low on a live site: no parallel runs, no automatic retries | Running at full speed | Automated traffic can look like, or become, abuse |
-
 ## Keeping the record honest
 
 | Do | Avoid | Why |

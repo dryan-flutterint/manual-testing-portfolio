@@ -10,11 +10,9 @@ behind them are in [Theory](./theory.md). This page is part of the
 1 Strategy --> 2 Plan --> 3 Design --> 5 Execute --> 6 Report --> 7 Summarise
                               |
                               +--> 4 Explore (alongside the scripted cases)
-
-8 Automate: optional, only for checks with a confirmed expected result
 ```
 
-## The eight stages
+## The seven stages
 
 | Stage | Question | Output |
 |---|---|---|
@@ -25,10 +23,6 @@ behind them are in [Theory](./theory.md). This page is part of the
 | 5. Execute | What happened? | Execution record |
 | 6. Report | What is wrong, and how is it reproduced? | Defect reports |
 | 7. Summarise | What was tested, what was found, what remains? | Test summary and metrics |
-| 8. Automate | Which stable checks are worth repeating? | Automated tests |
-
-Stages 1 to 7 always apply. Stage 8 is optional and comes last: automate a
-check only after its expected result has been confirmed.
 
 ### 1. Strategy
 
@@ -96,15 +90,6 @@ noted as unconfirmed.
 
 **Done when:** the counts match the execution record and the remaining
 risks are listed.
-
-### 8. Automate
-
-- Name each automated test after its scenario ID.
-- Turn Given and When steps into actions, and Then steps into checks.
-- Report a blocked run as Blocked, never as a pass.
-
-**Done when:** the automated test has run against the real system and its
-result agrees with the manual result.
 
 ## Feedback loops
 

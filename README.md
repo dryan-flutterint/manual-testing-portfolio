@@ -23,10 +23,3 @@ The portfolio includes 20 draft, unexecuted manual scenarios in Gherkin:
 
 See the [test strategy](./01-test-strategy/test-strategy.md) and
 [test summary](./06-test-metrics/test-summary.md) for scope and status.
-
-## Website test automation
-
-[09-test-automation](./09-test-automation/README.md) holds TypeScript and
-Playwright drafts of CORE-01, CORE-02, CORE-06 and CORE-20. They are
-unverified and currently blocked, so they do not change the execution status
-of the manual scenarios.

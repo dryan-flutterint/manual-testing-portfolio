@@ -8,7 +8,6 @@ order.
 | Actual result | What happened when the test was run | |
 | API | Application programming interface: a way for programs to request data directly, without a web page | |
 | Assumption | An expected result that does not yet have a confirmed source | [Theory](./theory.md#principles) |
-| Automated test | Code that performs a check and reports the result | [Theory](./theory.md#types-of-testing) |
 | Blocked | A result status: the test cannot be completed, and the reason is recorded | [Statuses](./methodology.md#result-statuses) |
 | Boundary value analysis | Testing at, and just beyond, the edges of a range | [Techniques](./theory.md#test-design-techniques) |
 | Bug | Another word for a defect | |

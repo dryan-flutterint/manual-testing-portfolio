@@ -44,7 +44,7 @@ mobile layouts.
 
 - Verifying every team's statistics
 - Testing account, payment or ticket features
-- Automated, performance and security testing
+- Performance and security testing
 - Modifying data on the website
 
 ## Test approach

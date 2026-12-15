@@ -11,7 +11,6 @@ it is ready. This page is part of the [Testing Framework](./README.md).
 | Git and GitHub | Keeping a history of changes and publishing the portfolio | Everything |
 | Visual Studio Code | Writing documents, feature files and code | Everything |
 | PowerShell | Running the commands in this guide | Optional |
-| Node.js, TypeScript and Playwright | Running automated website tests | Optional, automation only |
 
 ## Check your setup
 
@@ -21,7 +20,6 @@ Run each command in a new terminal.
 |---|---|---|
 | Git | `git --version` | 2.56.1 |
 | Visual Studio Code | `code --version` | 1.149.0 |
-| Node.js | `node --version` | 26.15.0 |
 | PowerShell | `$PSVersionTable.PSVersion` | 5.1 |
 | Microsoft Edge | Open `edge://version` in the browser | 159 |
 
@@ -75,21 +73,8 @@ No installation is needed. For each test session:
 PowerShell is built into Windows. Single commands, such as those in the
 table above, run normally.
 
-## 5. Node.js, TypeScript and Playwright
-
-Needed only for automated tests.
-
-1. Install Node.js from <https://nodejs.org/>.
-2. Open a new terminal so that it can find `node`.
-3. Follow the setup and commands in the
-   [automation README](../09-test-automation/README.md). It installs
-   Playwright and TypeScript for that folder only, and drives the
-   installed Microsoft Edge.
-
 ## Troubleshooting
 
 | Symptom | Likely cause | What to do |
 |---|---|---|
-| `node` is not recognised | The terminal was opened before Node.js was installed | Open a new terminal and try again |
-| `npm` is refused in PowerShell | Only signed scripts are allowed | Use `npm.cmd` and `npx.cmd`, as the automation README describes |
 | A page shows "Web Page Blocked" | A web filter blocks the address | Request access through the block page; record affected tests as Blocked |

@@ -14,7 +14,7 @@ no defect has been confirmed.
 ## Each stage in practice
 
 The stages are those in the
-[Methodology](../TESTING-FRAMEWORK/methodology.md#the-eight-stages).
+[Methodology](../TESTING-FRAMEWORK/methodology.md#the-seven-stages).
 
 | Stage | Artefact | Status |
 |---|---|---|
@@ -25,7 +25,6 @@ The stages are those in the
 | 5. Execute | [Core tests run 01](../08-test-execution/core-tests-run-01.md) | Not started; 20 of 20 not executed |
 | 6. Report | [Bug report template](../04-bug-reports/bug-report-template.md), [sample bug](../04-bug-reports/sample-mobile-display-bug.md) | Template ready; the sample is fictional |
 | 7. Summarise | [Test summary](../06-test-metrics/test-summary.md) | No execution claimed |
-| 8. Automate | [Website test automation](../09-test-automation/README.md) | 4 drafts (CORE-01, CORE-02, CORE-06, CORE-20); unverified and blocked |
 
 ## Theory in practice
 
@@ -38,8 +37,7 @@ Each principle is from the [Theory](../TESTING-FRAMEWORK/theory.md#principles).
 | Risk decides priority | The strategy rates "a finished game's score is displayed inconsistently" and "a page fails to load" as High |
 | Scripts and exploration find different things | The standings charter complements CORE-06–CORE-10 and CORE-18; it does not replace them |
 | Evidence makes a result repeatable | Run 01 has fields for date, browser, operating system, viewport and target |
-| Do no harm | Read-only use only, with no automated traffic |
-| Automation repeats checks | The automated drafts report a blocked run as Blocked, and do not change the manual status |
+| Do no harm | Read-only use only, with no disruptive traffic |
 
 ## What the real world added
 
@@ -49,7 +47,7 @@ time.
 
 | Obstacle | What happened | Response |
 |---|---|---|
-| Redirect and web filter | The automation notes record that the `.net` site began redirecting to `.com`, which the company web filter blocks | Automated drafts marked Blocked; access to be requested |
+| Redirect and web filter | The `.net` site began redirecting to `.com`, which the company web filter blocks | Affected scenarios recorded as Blocked; access to be requested |
 | Changing data | Standings and results change after every game | Record the season, source and observation time for each comparison |
 
 ## Next steps

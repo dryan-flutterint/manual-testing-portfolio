@@ -15,7 +15,7 @@ Theory                 Methodology              Real-World Application
 | Page | Type | What it covers |
 |---|---|---|
 | [Theory](./theory.md) | Theory | Principles, test documents, types of testing, design techniques |
-| [Testing Methodology](./methodology.md) | Methodology | The eight stages with a "done when" for each, feedback loops, and the rules that apply at every stage |
+| [Testing Methodology](./methodology.md) | Methodology | The seven stages with a "done when" for each, feedback loops, and the rules that apply at every stage |
 | [Testing Best Practices](./best-practices.md) | Methodology | What to do, what to avoid and why, grouped by activity |
 | [Bug Classification Guide](./bug-classification-guide.md) | Methodology | Type, severity, priority, reproducibility and status of a defect |
 | [Gherkin Test Template](./gherkin-test-template.md) | Methodology | A feature file template and six scenario patterns for website checks |

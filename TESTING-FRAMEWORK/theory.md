@@ -20,8 +20,6 @@ in use.
    data and the time.
 6. **Do no harm.** Use a live system only in ways its owner permits. Stop
    when blocked; do not work around a restriction.
-7. **Automation repeats checks; it does not replace judgement.** A run
-   that skips every test has tested nothing.
 
 ## Test documents
 
@@ -41,7 +39,6 @@ in use.
 |---|---|---|
 | Scripted manual | Following written steps and expected results | Repeatable checks of known behaviour |
 | Exploratory | A time-boxed session guided by a mission, not steps | Usability and unexpected behaviour |
-| Automated | Code that performs a check and reports the result | Stable checks that are run often |
 
 ## Test design techniques
 

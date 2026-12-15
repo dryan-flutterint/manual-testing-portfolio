@@ -33,12 +33,11 @@ The project is independent and is not affiliated with EuroLeague Basketball.
 - Recheck reported issues if they are subsequently fixed.
 
 Website testing will be manual and limited to normal, read-only use of the
-public website. No automated website traffic or disruptive testing will be
-performed.
+public website. No disruptive testing will be performed.
 
 ### Core website scenarios
 
-The 20 draft scenarios below are manual documentation, not automated tests.
+The 20 draft scenarios below are written for manual execution.
 Their expected behaviour and feature availability must be confirmed before
 execution; unavailable features should be recorded as not applicable.
 
