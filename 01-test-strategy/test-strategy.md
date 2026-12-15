@@ -34,8 +34,7 @@ The project is independent and is not affiliated with EuroLeague Basketball.
 
 Website testing will be manual and limited to normal, read-only use of the
 public website. No automated website traffic or disruptive testing will be
-performed. The separately documented API checks are outside this website
-strategy.
+performed.
 
 ### Core website scenarios
 

@@ -34,7 +34,7 @@ check only after its expected result has been confirmed.
 
 - Set what is in scope and out of scope.
 - List the risks, with impact and priority.
-- Choose the approach: scripted, exploratory, API, devices and layouts.
+- Choose the approach: scripted, exploratory, devices and layouts.
 - Set entry and exit criteria.
 
 **Done when:** scope, risks, approach and criteria are written down.
@@ -53,7 +53,6 @@ scenario IDs that cover it.
 - Write each case with a unique ID, steps and an expected result.
 - Use Given / When / Then for website scenarios, starting from the
   [Gherkin test template](./gherkin-test-template.md).
-- Use the [API test templates](./api-test-templates.md) for API checks.
 - Mark an expected result as a draft assumption until it has a source.
 
 **Done when:** every planned check has an ID, steps and an expected
@@ -123,7 +122,6 @@ The stages are not a straight line. Four things send the work back:
 | Stage | Start from |
 |---|---|
 | 3. Design: website | [Gherkin test template](./gherkin-test-template.md) |
-| 3. Design: API | [API test templates](./api-test-templates.md) |
 | 4. Explore | An exploratory charter, such as the [standings charter](../05-exploratory-sessions/standings-charter.md) |
 | 5. Execute | An execution record, such as [core tests run 01](../08-test-execution/core-tests-run-01.md) |
 | 6. Report | The [bug report template](../04-bug-reports/bug-report-template.md) |
@@ -167,7 +165,7 @@ comparison and the time of each observation.
 
 | Start testing when | Finish a session when |
 |---|---|
-| The pages or endpoints are accessible | Every selected case is executed, blocked or not applicable |
+| The pages are accessible | Every selected case is executed, blocked or not applicable |
 | The cases or charter are prepared | Results and evidence are recorded |
 | The environment details are recorded | Suspected defects are documented |
 | | Remaining risks and untested areas are noted |

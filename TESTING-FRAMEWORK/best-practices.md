@@ -67,19 +67,6 @@ For scenario wording, see the
 | Take notes as you go | Relying on memory at the end | Small observations are the first to be lost |
 | Debrief after every session | Ending when the time runs out | Findings become defect reports or new test cases |
 
-## API testing
-
-| Do | Avoid | Why |
-|---|---|---|
-| Read the documentation and confirm permission first | Testing an endpoint because it responds | A response is not permission |
-| Check the body, structure and headers as well as the status | Stopping at "200" | A 200 can carry wrong or empty data |
-| Test invalid input, changing one value at a time | Only testing the valid request | Most defects are in how errors are handled |
-| Keep keys and tokens out of files and commits | Pasting a key into a collection or script | A committed secret stays in the history |
-| Leave load and rate-limit tests to systems you own | Forcing a limit on someone else's service | It can disrupt the service for real users |
-
-For what to cover, see
-[Core Areas of API Testing](./core-areas-of-api-testing.md).
-
 ## Automation
 
 | Do | Avoid | Why |

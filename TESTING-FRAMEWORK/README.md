@@ -19,8 +19,6 @@ Theory                 Methodology              Real-World Application
 | [Testing Best Practices](./best-practices.md) | Methodology | What to do, what to avoid and why, grouped by activity |
 | [Bug Classification Guide](./bug-classification-guide.md) | Methodology | Type, severity, priority, reproducibility and status of a defect |
 | [Gherkin Test Template](./gherkin-test-template.md) | Methodology | A feature file template and six scenario patterns for website checks |
-| [Core Areas of API Testing](./core-areas-of-api-testing.md) | Theory | The 12 areas an API test should cover |
-| [API Test Templates](./api-test-templates.md) | Methodology | One copy-ready test template for each of the 12 areas |
 | [Tools Setup](./tools-setup.md) | Reference | The tools used, how to check each one, and troubleshooting |
 | [Glossary](./glossary.md) | Reference | The terms used in the framework, in alphabetical order |
 
@@ -31,12 +29,11 @@ Theory                 Methodology              Real-World Application
 3. Keep [Testing Best Practices](./best-practices.md) open while working.
 4. Use the [Gherkin Test Template](./gherkin-test-template.md) when
    writing website scenarios.
-5. Use the API pages when the work is about requests and responses.
-6. Use the [Bug Classification Guide](./bug-classification-guide.md) when
+5. Use the [Bug Classification Guide](./bug-classification-guide.md) when
    writing a defect report.
-7. Look up tools in [Tools Setup](./tools-setup.md) and terms in the
+6. Look up tools in [Tools Setup](./tools-setup.md) and terms in the
    [Glossary](./glossary.md).
-8. See the [Real-World Application](../REAL-WORLD-APPLICATION/README.md)
+7. See the [Real-World Application](../REAL-WORLD-APPLICATION/README.md)
    for each stage in practice, with its current status.
 
 ## Limitations

@@ -41,11 +41,7 @@ in use.
 |---|---|---|
 | Scripted manual | Following written steps and expected results | Repeatable checks of known behaviour |
 | Exploratory | A time-boxed session guided by a mission, not steps | Usability and unexpected behaviour |
-| API | Checking requests and responses without the user interface | The data and rules behind the pages |
 | Automated | Code that performs a check and reports the result | Stable checks that are run often |
-
-API testing has its own 12 areas. See
-[Core Areas of API Testing](./core-areas-of-api-testing.md).
 
 ## Test design techniques
 

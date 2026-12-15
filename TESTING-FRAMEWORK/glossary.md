@@ -6,14 +6,13 @@ order.
 | Term | Meaning | See |
 |---|---|---|
 | Actual result | What happened when the test was run | |
-| API | Application programming interface: a way for programs to request data directly, without a web page | [Core areas](./core-areas-of-api-testing.md) |
+| API | Application programming interface: a way for programs to request data directly, without a web page | |
 | Assumption | An expected result that does not yet have a confirmed source | [Theory](./theory.md#principles) |
 | Automated test | Code that performs a check and reports the result | [Theory](./theory.md#types-of-testing) |
 | Blocked | A result status: the test cannot be completed, and the reason is recorded | [Statuses](./methodology.md#result-statuses) |
 | Boundary value analysis | Testing at, and just beyond, the edges of a range | [Techniques](./theory.md#test-design-techniques) |
 | Bug | Another word for a defect | |
 | Charter | The mission, areas to explore and time box for one exploratory session | [Methodology](./methodology.md#4-explore) |
-| Collection | A saved group of API requests and their test scripts in Postman | [Tools](./tools-setup.md#4-postman) |
 | Confirmed defect | A defect that has been reproduced, and whose expected behaviour has a source | [Theory](./theory.md#suspected-and-confirmed-defects) |
 | Defect | A difference between the confirmed expected result and the actual result | [Bug guide](./bug-classification-guide.md) |
 | Draft | Written, but not yet confirmed or executed | |
@@ -32,7 +31,7 @@ order.
 | Given / When / Then | The starting state, the action and the expected outcome of a scenario | [Gherkin template](./gherkin-test-template.md) |
 | Happy path | A valid request or journey in which nothing goes wrong | |
 | Header | Extra information sent with a request or response, such as `Content-Type` | |
-| HTTP status code | A three-digit number that says how a request ended, such as 200, 404 or 429 | [Core areas](./core-areas-of-api-testing.md) |
+| HTTP status code | A three-digit number that says how a request ended, such as 200, 404 or 429 | |
 | JSON | A text format for structured data, used by many APIs | |
 | Negative testing | Checking that invalid input fails clearly | [Techniques](./theory.md#test-design-techniques) |
 | Not applicable | A result status: the feature or test condition does not apply, and the reason is recorded | [Statuses](./methodology.md#result-statuses) |
@@ -41,7 +40,7 @@ order.
 | Placeholder | Text in angle brackets in a template, to be replaced with a real value | |
 | Precondition | Something that must be true before the steps start | |
 | Priority | How soon a defect should be fixed | [Bug guide](./bug-classification-guide.md#3-priority) |
-| Rate limiting | A limit on how many requests a client may send in a period | [Core areas](./core-areas-of-api-testing.md) |
+| Rate limiting | A limit on how many requests a client may send in a period | |
 | Regression | Something that worked before and stopped working after a change | |
 | Reproduce | Make an issue happen again by following the same steps | |
 | Request | What a client sends to an API or website: a method, an address, headers and sometimes a body | |

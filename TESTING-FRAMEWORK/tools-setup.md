@@ -7,11 +7,10 @@ it is ready. This page is part of the [Testing Framework](./README.md).
 
 | Tool | Used for | Needed for |
 |---|---|---|
-| Web browser and its developer tools | Running manual scenarios; viewing requests in the Network tab; setting a viewport size | All website and manual API checks |
+| Web browser and its developer tools | Running manual scenarios; viewing requests in the Network tab; setting a viewport size | All website checks |
 | Git and GitHub | Keeping a history of changes and publishing the portfolio | Everything |
 | Visual Studio Code | Writing documents, feature files and code | Everything |
-| Postman | Sending API requests and running their test scripts | API tests |
-| PowerShell | Running a scripted API check | Optional |
+| PowerShell | Running the commands in this guide | Optional |
 | Node.js, TypeScript and Playwright | Running automated website tests | Optional, automation only |
 
 ## Check your setup
@@ -25,7 +24,6 @@ Run each command in a new terminal.
 | Node.js | `node --version` | 26.15.0 |
 | PowerShell | `$PSVersionTable.PSVersion` | 5.1 |
 | Microsoft Edge | Open `edge://version` in the browser | 159 |
-| Postman | Open the application | Desktop application and VS Code extension both installed |
 
 On a managed work machine, install software only through the approved
 route, and do not change security settings to make a tool work.
@@ -70,32 +68,14 @@ No installation is needed. For each test session:
 | Extension | Purpose | Status on 14 December 2026 |
 |---|---|---|
 | PowerShell (`ms-vscode.powershell`) | Editing PowerShell scripts | Installed |
-| Postman (`postman.postman-for-vscode`) | Sending API requests inside VS Code | Installed |
 | A Gherkin or Cucumber extension | Colouring `.feature` files | Not installed; optional |
 
-## 4. Postman
-
-1. Install the desktop application from
-   <https://www.postman.com/downloads/>, or use the VS Code extension.
-2. Select **Import** and choose the collection file.
-3. Open a request, select **Send**, then read **Test Results**.
-
-The portfolio's steps are in the
-[API tests README](../07-api-testing/README.md).
-
-## 5. PowerShell
+## 4. PowerShell
 
 PowerShell is built into Windows. Single commands, such as those in the
 table above, run normally.
 
-Script files are different. On the machine used for this portfolio, a
-machine-wide policy (`AllSigned`) allows only digitally signed scripts.
-[test-api.ps1](../07-api-testing/test-api.ps1) is not signed, so it was
-refused when run on 14 December 2026. Do not try to work around the
-policy. Run the same check by hand instead: it is API-001 in the
-[API test cases](../07-api-testing/api-test-cases.md).
-
-## 6. Node.js, TypeScript and Playwright
+## 5. Node.js, TypeScript and Playwright
 
 Needed only for automated tests.
 
@@ -112,7 +92,4 @@ Needed only for automated tests.
 |---|---|---|
 | `node` is not recognised | The terminal was opened before Node.js was installed | Open a new terminal and try again |
 | `npm` is refused in PowerShell | Only signed scripts are allowed | Use `npm.cmd` and `npx.cmd`, as the automation README describes |
-| A `.ps1` file "is not digitally signed" | Only signed scripts are allowed | Do not bypass the policy; run the check by hand |
 | A page shows "Web Page Blocked" | A web filter blocks the address | Request access through the block page; record affected tests as Blocked |
-| A script receives status 429 or a challenge page | The site challenges automated clients | Stop, record it, and run the check in a browser |
-| Postman will not import a collection | The file is not valid JSON | Check that nothing follows the final closing brace |
