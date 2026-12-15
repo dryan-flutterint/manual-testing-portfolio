@@ -17,5 +17,10 @@ game belongs to the requested season and round.
 
 ## Notes
 
+The theory behind these checks is in
+[Core Areas of API Testing](../TESTING-FRAMEWORK/core-areas-of-api-testing.md),
+with a template for each area in
+[API Test Templates](../TESTING-FRAMEWORK/api-test-templates.md).
+
 This is an independent learning project. The endpoint and response may
 change; the checks are based on observed behaviour, not an official contract.

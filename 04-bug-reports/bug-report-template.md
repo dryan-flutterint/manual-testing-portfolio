@@ -2,11 +2,16 @@
 
 Copy this template into a new file for each bug...
 
+Use the
+[bug classification guide](../TESTING-FRAMEWORK/bug-classification-guide.md)
+to set the type, severity, priority and status.
+
 | Field | Details |
 |---|---|
 | ID | BUG-001 |
 | Related scenario | CORE-XX |
 | Status | To be recorded |
+| Type | To be assessed |
 | Severity | To be assessed |
 | Priority | To be assessed |
 | Date and time | To be recorded |
