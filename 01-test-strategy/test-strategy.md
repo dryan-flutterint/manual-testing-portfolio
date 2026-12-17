@@ -14,7 +14,9 @@ The project is independent and is not affiliated with EuroLeague Basketball.
 - Website navigation
 - Fixtures and results
 - Standings
-- News content and basic keyboard navigation
+- Stats, teams, and players
+- News, video, and basic keyboard navigation
+- Public Fantasy and ELTV landing pages and their link destinations
 - Desktop and mobile layouts
 
 ### Out of scope
@@ -23,6 +25,8 @@ The project is independent and is not affiliated with EuroLeague Basketball.
 - Account creation and changes to personal data
 - Security and load testing
 - Testing third-party websites
+- BKT EuroCup and NextGen League
+- Fantasy gameplay, subscriptions, and paid streaming
 
 ## Test approach
 
@@ -37,9 +41,10 @@ public website. No disruptive testing will be performed.
 
 ### Core website scenarios
 
-The 20 draft scenarios below are written for manual execution.
+The 40 draft scenarios below are written for manual execution.
 Their expected behaviour and feature availability must be confirmed before
-execution; unavailable features should be recorded as not applicable.
+execution. When an explicitly optional feature is unavailable, record the
+scenario as not applicable. Record inaccessible pages as blocked.
 
 | Area | Scenarios | Feature file |
 |---|---|---|
@@ -47,6 +52,12 @@ execution; unavailable features should be recorded as not applicable.
 | Standings | CORE-06–CORE-10 | [Standings](../03-test-cases/standings.feature) |
 | Games and results | CORE-11–CORE-15 | [Games and results](../03-test-cases/games-and-results.feature) |
 | Content and usability | CORE-16–CORE-20 | [Content and usability](../03-test-cases/content-and-usability.feature) |
+| Stats | CORE-21–CORE-24 | [Stats](../03-test-cases/stats.feature) |
+| Teams | CORE-25–CORE-27 | [Teams](../03-test-cases/teams.feature) |
+| Players | CORE-28–CORE-30 | [Players](../03-test-cases/players.feature) |
+| News and video | CORE-31–CORE-34 | [News and video](../03-test-cases/news-and-video.feature) |
+| Fantasy | CORE-35–CORE-37 | [Fantasy](../03-test-cases/fantasy.feature) |
+| ELTV | CORE-38–CORE-40 | [ELTV](../03-test-cases/eltv.feature) |
 
 See the [test summary](../06-test-metrics/test-summary.md) for execution
 status.
@@ -74,8 +85,8 @@ Record the following for each test session:
 
 ## Test data
 
-Use publicly visible fixtures, results and standings. Sports data changes over
-time, so record the game, season and observation time when relevant.
+Use publicly visible website content and sports data. Record the selected
+items, season, source, and observation time when relevant.
 
 Expected results should be based on observed behaviour or reliable
 requirements where available. If an expectation cannot be confirmed, record

@@ -17,7 +17,7 @@ desktop and mobile layouts.
 ## Areas to explore
 
 - Navigation to and from standings
-- Season and Table View controls
+- Season and View controls in Table settings
 - Table readability and scrolling
 - Club names and links, if available
 - Behaviour at different window sizes

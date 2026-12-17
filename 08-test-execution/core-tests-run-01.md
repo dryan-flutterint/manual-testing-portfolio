@@ -10,12 +10,12 @@
 | Browser and version | To be recorded |
 | Operating system | To be recorded |
 | Device or viewport | To be recorded |
-| Target | https://www.euroleaguebasketball.net/en/euroleague/ |
+| Target | https://www.euroleaguebasketball.com/en |
 
 For data-dependent scenarios, record the selected season or round, source,
 observation time and any item used for comparison. Record the chosen link,
-club, game, article or table view where relevant. Confirm draft expectations
-before marking a result as passed or failed.
+club, player, statistic, game, article, video or table view where relevant.
+Confirm draft expectations before marking a result as passed or failed.
 
 ## Results
 
@@ -41,6 +41,26 @@ before marking a result as passed or failed.
 | CORE-18 | Not recorded | Not executed | — |
 | CORE-19 | Not recorded | Not executed | — |
 | CORE-20 | Not recorded | Not executed | — |
+| CORE-21 | Not recorded | Not executed | — |
+| CORE-22 | Not recorded | Not executed | — |
+| CORE-23 | Not recorded | Not executed | — |
+| CORE-24 | Not recorded | Not executed | — |
+| CORE-25 | Not recorded | Not executed | — |
+| CORE-26 | Not recorded | Not executed | — |
+| CORE-27 | Not recorded | Not executed | — |
+| CORE-28 | Not recorded | Not executed | — |
+| CORE-29 | Not recorded | Not executed | — |
+| CORE-30 | Not recorded | Not executed | — |
+| CORE-31 | Not recorded | Not executed | — |
+| CORE-32 | Not recorded | Not executed | — |
+| CORE-33 | Not recorded | Not executed | — |
+| CORE-34 | Not recorded | Not executed | — |
+| CORE-35 | Not recorded | Not executed | — |
+| CORE-36 | Not recorded | Not executed | — |
+| CORE-37 | Not recorded | Not executed | — |
+| CORE-38 | Not recorded | Not executed | — |
+| CORE-39 | Not recorded | Not executed | — |
+| CORE-40 | Not recorded | Not executed | — |
 
 ## Summary
 
@@ -50,7 +70,7 @@ before marking a result as passed or failed.
 | Failed | 0 |
 | Blocked | 0 |
 | Not applicable | 0 |
-| Not executed | 20 |
+| Not executed | 40 |
 
 ## Notes and outstanding risks
 
